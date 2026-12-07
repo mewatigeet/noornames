@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mewatigeet.github.io/noornames/sitemap.xml
